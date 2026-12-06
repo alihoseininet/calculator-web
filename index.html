@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="ماشین‌حساب آنلاین alihoseini.net">
+  <title>ماشین‌حساب | alihoseini.net</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <span class="brand" dir="ltr"><span class="brand-mark" aria-hidden="true">=</span>alihoseini<span class="brand-domain">.net</span></span>
+    </header>
+
+    <main class="workspace">
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">ماشین‌حساب<span aria-hidden="true">.</span></h1>
+        <p>برای حساب‌وکتاب روزمره، با لمس یا صفحه‌کلید.</p>
+        <div class="shortcuts" aria-label="میان‌برهای صفحه‌کلید">
+          <span><kbd dir="ltr">Enter</kbd> نتیجه</span>
+          <span><kbd dir="ltr">Esc</kbd> پاک‌کردن</span>
+        </div>
+      </section>
+
+      <section class="calculator" aria-labelledby="page-title" dir="ltr">
+        <div class="toolbar">
+          <button type="button" class="icon-button" id="history-toggle" title="تاریخچه" aria-label="تاریخچه" aria-controls="history" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.4 7.1M3 5v6h6m3-4v5l3 2"/></svg>
+          </button>
+          <button type="button" class="icon-button" data-key="backspace" title="حذف آخرین رقم" aria-label="حذف آخرین رقم">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-7-7 7-7zm2 4 6 6m0-6-6 6"/></svg>
+          </button>
+        </div>
+        <div class="screen">
+          <div class="expression" id="expression" aria-hidden="true"></div>
+          <output class="result" id="result" aria-label="نتیجه">0</output>
+        </div>
+        <div class="keypad">
+          <button type="button" class="utility" data-key="clear" aria-label="پاک‌کردن کامل">AC</button>
+          <button type="button" class="utility" data-key="sign" aria-label="تغییر علامت">±</button>
+          <button type="button" class="utility" data-key="%" aria-label="درصد">%</button>
+          <button type="button" class="operator" data-key="/" aria-label="تقسیم" aria-pressed="false">÷</button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <button type="button" class="operator" data-key="*" aria-label="ضرب" aria-pressed="false">×</button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button type="button" class="operator" data-key="-" aria-label="تفریق" aria-pressed="false">−</button>
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button type="button" class="operator" data-key="+" aria-label="جمع" aria-pressed="false">+</button>
+          <button type="button" class="zero" data-key="0">0</button>
+          <button type="button" data-key="." aria-label="ممیز">.</button>
+          <button type="button" class="equals" data-key="=" aria-label="مساوی">=</button>
+        </div>
+        <section class="history" id="history" aria-labelledby="history-title" dir="rtl" hidden>
+          <div class="history-heading">
+            <h2 id="history-title">تاریخچه</h2>
+            <button type="button" id="history-close" class="icon-button" aria-label="بستن تاریخچه">×</button>
+          </div>
+          <p id="history-empty">محاسبه‌های این صفحه اینجا نمایش داده می‌شوند.</p>
+          <ol id="history-items"></ol>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
